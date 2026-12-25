@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "demo_topic/msg/Num",
+      "fields": [
+        {
+          "name": "num1",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "num2",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "demo_topic/msg/Num",
+      "hash_string": "RIHS01_35324e3295958e2c5d2ca8fa88e7e7b1d5c539429b5c72f79dd1f6582bd66a85"
+    }
+  ]
+}

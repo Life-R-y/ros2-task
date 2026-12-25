@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/tu/ros2_ws/build/demo_topic/cmake_install.cmake",
+		"/home/tu/ros2_ws/build/demo_topic/demo_topic__py/cmake_install.cmake",
+		"/home/tu/ros2_ws/build/demo_topic/demo_topic__rs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

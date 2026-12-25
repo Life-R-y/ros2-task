@@ -1,0 +1,240 @@
+[0.008s] Invoking command in '/home/tu/ros2_ws/build/demo_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tu/ros2_ws/src/demo_topic -DCMAKE_INSTALL_PREFIX=/home/tu/ros2_ws/install/demo_topic
+[0.022s] -- Found ament_cmake: 2.8.10 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[0.087s] -- Found rclcpp: 32.0.7 (/opt/ros/lyrical/share/rclcpp/cmake)
+[0.098s] -- Found rosidl_generator_c: 5.2.3 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[0.100s] -- Found rosidl_generator_cpp: 5.2.3 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[0.105s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.110s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.143s] -- Found rmw_implementation_cmake: 7.10.3 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+[0.143s] -- Found rmw_fastrtps_cpp: 9.4.12 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+[0.160s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.199s] -- Found rosidl_default_generators: 1.8.1 (/opt/ros/lyrical/share/rosidl_default_generators/cmake)
+[0.202s] -- Found rosidl_adapter: 5.2.3 (/opt/ros/lyrical/share/rosidl_adapter/cmake)
+[0.468s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.506s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.748s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter Development NumPy Development.Module Development.Embed
+[0.767s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+[0.797s] -- Configuring done (0.8s)
+[0.831s] -- Generating done (0.0s)
+[0.850s] -- Build files have been written to: /home/tu/ros2_ws/build/demo_topic
+[0.855s] Invoked command in '/home/tu/ros2_ws/build/demo_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tu/ros2_ws/src/demo_topic -DCMAKE_INSTALL_PREFIX=/home/tu/ros2_ws/install/demo_topic
+[0.856s] Invoking command in '/home/tu/ros2_ws/build/demo_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tu/ros2_ws/build/demo_topic -- -j24 -l24
+[0.896s] [  2%] [1m[34mGenerating Rust code for ROS interfaces[0m
+[0.896s] [  5%] [1m[34mGenerating type hashes for ROS interfaces[0m
+[1.005s] [  5%] Built target demo_topic__rosidl_generator_type_description
+[1.014s] [  7%] [1m[34mGenerating C code for ROS interfaces[0m
+[1.023s] [ 10%] [1m[34mGenerating C++ code for ROS interfaces[0m
+[1.026s] [ 10%] Built target demo_topic__rs
+[1.174s] [ 12%] [32mBuilding C object CMakeFiles/demo_topic__rosidl_generator_c.dir/rosidl_generator_c/demo_topic/msg/detail/num__description.c.o[0m
+[1.174s] [ 15%] [32mBuilding C object CMakeFiles/demo_topic__rosidl_generator_c.dir/rosidl_generator_c/demo_topic/msg/detail/num__functions.c.o[0m
+[1.174s] [ 17%] [32mBuilding C object CMakeFiles/demo_topic__rosidl_generator_c.dir/rosidl_generator_c/demo_topic/msg/detail/num__type_support.c.o[0m
+[1.182s] [ 17%] Built target demo_topic__cpp
+[1.211s] [ 20%] [1m[32mLinking C shared library libdemo_topic__rosidl_generator_c.so[0m
+[1.241s] [ 20%] Built target demo_topic__rosidl_generator_c
+[1.248s] [ 23%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.250s] [ 30%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
+[1.250s] [ 30%] [1m[34mGenerating C introspection for ROS interfaces[0m
+[1.250s] [ 30%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[1.250s] [ 33%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
+[1.382s] [ 35%] [32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/demo_topic/msg/num__type_support.cpp.o[0m
+[1.388s] [ 38%] [32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_c.dir/rosidl_typesupport_c/demo_topic/msg/num__type_support.cpp.o[0m
+[1.399s] [ 41%] [32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/demo_topic/msg/detail/num__type_support.cpp.o[0m
+[1.412s] [ 43%] [32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/demo_topic/msg/detail/num__type_support_c.cpp.o[0m
+[1.438s] [ 46%] [32mBuilding C object CMakeFiles/demo_topic__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/demo_topic/msg/detail/num__type_support.c.o[0m
+[1.447s] [ 48%] [1m[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_c.so[0m
+[1.468s] [ 51%] [1m[32mLinking C shared library libdemo_topic__rosidl_typesupport_introspection_c.so[0m
+[1.475s] [ 51%] Built target demo_topic__rosidl_typesupport_c
+[1.490s] [ 51%] Built target demo_topic__rosidl_typesupport_introspection_c
+[1.690s] [ 53%] [1m[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_cpp.so[0m
+[1.692s] [ 56%] [1m[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_introspection_cpp.so[0m
+[1.724s] [ 56%] Built target demo_topic__rosidl_typesupport_cpp
+[1.724s] [ 56%] Built target demo_topic__rosidl_typesupport_introspection_cpp
+[1.741s] [ 58%] [32mBuilding CXX object CMakeFiles/publisher_node.dir/src/publisher.cpp.o[0m
+[1.742s] [ 61%] [32mBuilding CXX object CMakeFiles/subscriber_node.dir/src/subscriber.cpp.o[0m
+[1.806s] [ 64%] [1m[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_fastrtps_c.so[0m
+[1.850s] [ 64%] Built target demo_topic__rosidl_typesupport_fastrtps_c
+[1.859s] [ 66%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.014s] [ 69%] [32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/demo_topic/msg/detail/dds_fastrtps/num__type_support.cpp.o[0m
+[2.363s] [ 71%] [1m[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.412s] [ 71%] Built target demo_topic__rosidl_typesupport_fastrtps_cpp
+[2.430s] [ 71%] Built target demo_topic
+[2.446s] [ 74%] [1m[34mGenerating Python code for ROS interfaces[0m
+[2.646s] [ 74%] Built target demo_topic__py
+[2.664s] [ 76%] [32mBuilding C object CMakeFiles/demo_topic__rosidl_generator_py.dir/rosidl_generator_py/demo_topic/msg/_num_s.c.o[0m
+[2.671s] [ 76%] Built target ament_cmake_python_sync_demo_topic
+[2.786s] [ 79%] [1m[32mLinking C shared library libdemo_topic__rosidl_generator_py.so[0m
+[2.805s] running egg_info
+[2.814s] creating demo_topic.egg-info
+[2.814s] writing demo_topic.egg-info/PKG-INFO
+[2.814s] writing dependency_links to demo_topic.egg-info/dependency_links.txt
+[2.815s] writing top-level names to demo_topic.egg-info/top_level.txt
+[2.815s] writing manifest file 'demo_topic.egg-info/SOURCES.txt'
+[2.826s] [ 79%] Built target demo_topic__rosidl_generator_py
+[2.841s] [ 84%] [32mBuilding C object CMakeFiles/demo_topic_s__rosidl_typesupport_c.dir/rosidl_generator_py/demo_topic/_demo_topic_s.ep.rosidl_typesupport_c.c.o[0m
+[2.841s] [ 84%] [32mBuilding C object CMakeFiles/demo_topic_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/demo_topic/_demo_topic_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.843s] [ 87%] [32mBuilding C object CMakeFiles/demo_topic_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/demo_topic/_demo_topic_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.844s] reading manifest file 'demo_topic.egg-info/SOURCES.txt'
+[2.844s] writing manifest file 'demo_topic.egg-info/SOURCES.txt'
+[2.876s] [ 87%] Built target ament_cmake_python_build_demo_topic_egg
+[2.905s] [ 89%] [1m[32mLinking C shared module rosidl_generator_py/demo_topic/demo_topic_s__rosidl_typesupport_introspection_c.so[0m
+[2.910s] [ 92%] [1m[32mLinking C shared module rosidl_generator_py/demo_topic/demo_topic_s__rosidl_typesupport_c.so[0m
+[2.910s] [ 94%] [1m[32mLinking C shared module rosidl_generator_py/demo_topic/demo_topic_s__rosidl_typesupport_fastrtps_c.so[0m
+[2.930s] [ 94%] Built target demo_topic_s__rosidl_typesupport_introspection_c
+[2.937s] [ 94%] Built target demo_topic_s__rosidl_typesupport_fastrtps_c
+[2.937s] [ 94%] Built target demo_topic_s__rosidl_typesupport_c
+[5.002s] [ 97%] [1m[32mLinking CXX executable publisher_node[0m
+[5.138s] [ 97%] Built target publisher_node
+[6.521s] [100%] [1m[32mLinking CXX executable subscriber_node[0m
+[6.669s] [100%] Built target subscriber_node
+[6.679s] Invoked command in '/home/tu/ros2_ws/build/demo_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tu/ros2_ws/build/demo_topic -- -j24 -l24
+[6.689s] Invoking command in '/home/tu/ros2_ws/build/demo_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tu/ros2_ws/build/demo_topic
+[6.695s] -- Install configuration: ""
+[6.695s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/ament_index/resource_index/rosidl_interfaces/demo_topic
+[6.695s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/msg/Num.json
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/num.h
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_generator_c__visibility_control.h
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__description.c
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__struct.h
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__functions.c
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__functions.h
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.h
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.c
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/library_path.sh
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/library_path.dsv
+[6.696s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_generator_c.so
+[6.697s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_generator_c.so" to ""
+[6.697s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic
+[6.697s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg
+[6.697s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.697s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail
+[6.697s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__rosidl_typesupport_fastrtps_c.h
+[6.697s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_fastrtps_c.so
+[6.697s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_fastrtps_c.so" to ""
+[6.697s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic
+[6.697s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg
+[6.697s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/num.hpp
+[6.698s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.698s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail
+[6.698s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__builder.hpp
+[6.698s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__traits.hpp
+[6.698s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.hpp
+[6.698s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__struct.hpp
+[6.698s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic
+[6.698s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg
+[6.698s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.698s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail
+[6.698s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__rosidl_typesupport_fastrtps_cpp.hpp
+[6.698s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/dds_fastrtps
+[6.698s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_fastrtps_cpp.so
+[6.699s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.699s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic
+[6.699s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg
+[6.699s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.699s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail
+[6.699s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__rosidl_typesupport_introspection_c.h
+[6.699s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.c
+[6.699s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_introspection_c.so
+[6.699s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_introspection_c.so" to ""
+[6.699s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_c.so
+[6.699s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_c.so" to ""
+[6.699s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic
+[6.699s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg
+[6.700s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail
+[6.700s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.cpp
+[6.700s] -- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__rosidl_typesupport_introspection_cpp.hpp
+[6.700s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_introspection_cpp.so
+[6.700s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_introspection_cpp.so" to ""
+[6.700s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_cpp.so
+[6.700s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_cpp.so" to ""
+[6.700s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/pythonpath.sh
+[6.700s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/pythonpath.dsv
+[6.701s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_fastrtps_c.so
+[6.701s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_fastrtps_c.so" to ""
+[6.701s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_introspection_c.so
+[6.701s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_introspection_c.so" to ""
+[6.701s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_c.so
+[6.701s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_c.so" to ""
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_generator_py.so
+[6.702s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_generator_py.so" to ""
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/Cargo.toml
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src/msg
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src/msg/rmw.rs
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src/msg.rs
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src/lib.rs
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/build.rs
+[6.702s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/msg/Num.idl
+[6.703s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/msg/Num.msg
+[6.703s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/demo_topic/publisher_node
+[6.703s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/demo_topic/publisher_node" to ""
+[6.703s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/demo_topic/subscriber_node
+[6.705s] -- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/demo_topic/subscriber_node" to ""
+[6.705s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/ament_index/resource_index/package_run_dependencies/demo_topic
+[6.705s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/ament_index/resource_index/parent_prefix_path/demo_topic
+[6.705s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/ament_prefix_path.sh
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/ament_prefix_path.dsv
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/path.sh
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/path.dsv
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.bash
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.fish
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.sh
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.zsh
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.dsv
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/package.dsv
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/ament_index/resource_index/packages/demo_topic
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_cExport.cmake
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_cExport-noconfig.cmake
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_typesupport_fastrtps_cExport.cmake
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_cppExport.cmake
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_introspection_cExport.cmake
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.706s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_cExport.cmake
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_cExport-noconfig.cmake
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_introspection_cppExport.cmake
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_cppExport.cmake
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_cppExport-noconfig.cmake
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_pyExport.cmake
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_pyExport-noconfig.cmake
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info/dependency_links.txt
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info/top_level.txt
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info/SOURCES.txt
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info/PKG-INFO
+[6.707s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic
+[6.707s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_c.so
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/_demo_topic_s.ep.rosidl_typesupport_introspection_c.c
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/_demo_topic_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/__init__.py
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/_num_s.c
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/_num.py
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/__init__.py
+[6.707s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_fastrtps_c.so
+[6.707s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/py.typed
+[6.708s] -- Up-to-date: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_introspection_c.so
+[6.708s] -- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/_demo_topic_s.ep.rosidl_typesupport_c.c
+[6.741s] Listing '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic'...
+[6.741s] Compiling '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/__init__.py'...
+[6.741s] Listing '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg'...
+[6.741s] Compiling '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/__init__.py'...
+[6.741s] Compiling '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/_num.py'...
+[6.745s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/rosidl_cmake-extras.cmake
+[6.745s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.745s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/ament_cmake_export_libraries-extras.cmake
+[6.745s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/ament_cmake_export_targets-extras.cmake
+[6.745s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.745s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.745s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.746s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[6.746s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topicConfig.cmake
+[6.746s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topicConfig-version.cmake
+[6.746s] -- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/package.xml
+[6.747s] Invoked command in '/home/tu/ros2_ws/build/demo_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tu/ros2_ws/build/demo_topic

@@ -1,0 +1,25 @@
+{
+  "package_name": "demo_topic",
+  "output_dir": "/home/tu/ros2_ws/build/demo_topic/rosidl_generator_py/demo_topic",
+  "template_dir": "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource",
+  "idl_tuples": [
+    "/home/tu/ros2_ws/build/demo_topic/rosidl_adapter/demo_topic:msg/Num.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py",
+    "/opt/ros/lyrical/lib/python3.14/site-packages/rosidl_generator_py/__init__.py",
+    "/opt/ros/lyrical/lib/python3.14/site-packages/rosidl_generator_py/generate_py_impl.py",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_action_pkg_typesupport_entry_point.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_action.py.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_idl_pkg_typesupport_entry_point.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_idl_support.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_idl.py.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_msg_check_fields.py.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_msg_pkg_typesupport_entry_point.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_msg_support.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_msg.py.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_srv_pkg_typesupport_entry_point.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_srv.py.em",
+    "/home/tu/ros2_ws/build/demo_topic/rosidl_adapter/demo_topic/msg/Num.idl"
+  ]
+}

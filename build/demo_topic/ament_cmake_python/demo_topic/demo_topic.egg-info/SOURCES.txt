@@ -1,0 +1,9 @@
+setup.py
+demo_topic/__init__.py
+demo_topic/py.typed
+demo_topic.egg-info/PKG-INFO
+demo_topic.egg-info/SOURCES.txt
+demo_topic.egg-info/dependency_links.txt
+demo_topic.egg-info/top_level.txt
+demo_topic/msg/__init__.py
+demo_topic/msg/_num.py

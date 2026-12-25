@@ -1,0 +1,7 @@
+{
+  "package_name": "demo_topic",
+  "output_dir": "/home/tu/ros2_ws/build/demo_topic/rosidl_generator_type_description/demo_topic",
+  "idl_tuples": [
+    "/home/tu/ros2_ws/build/demo_topic/rosidl_adapter/demo_topic:msg/Num.idl"
+  ]
+}

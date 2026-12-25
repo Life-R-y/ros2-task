@@ -1,0 +1,2 @@
+Invoking command in '/home/tu/ros2_ws/build/demo_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tu/ros2_ws/src/demo_topic -DCMAKE_INSTALL_PREFIX=/home/tu/ros2_ws/install/demo_topic
+Invoked command in '/home/tu/ros2_ws/build/demo_topic' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tu/ros2_ws/src/demo_topic -DCMAKE_INSTALL_PREFIX=/home/tu/ros2_ws/install/demo_topic

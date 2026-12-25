@@ -1,0 +1,101 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"add_custom_command"
+		],
+		"files" : 
+		[
+			"/home/tu/ros2_ws/build/demo_topic/demo_topic__py/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 43,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 27,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "demo_topic::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "demo_topic__py::@388e9f73a4f0270f6167",
+	"name" : "demo_topic__py",
+	"orderDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "Python3::Interpreter::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "demo_topic::@6890427a1f51a3e7e1df"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "demo_topic__py",
+		"source" : "/home/tu/ros2_ws/build/demo_topic/demo_topic__py"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/tu/ros2_ws/build/demo_topic/demo_topic__py/CMakeFiles/demo_topic__py",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/tu/ros2_ws/build/demo_topic/demo_topic__py/CMakeFiles/demo_topic__py.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/tu/ros2_ws/build/demo_topic/rosidl_generator_py/demo_topic/_demo_topic_s.ep.rosidl_typesupport_fastrtps_c.c.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

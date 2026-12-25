@@ -1,0 +1,17 @@
+{
+  "package_name": "demo_topic",
+  "output_dir": "/home/tu/ros2_ws/build/demo_topic/rosidl_typesupport_cpp/demo_topic",
+  "template_dir": "/opt/ros/lyrical/share/rosidl_typesupport_cpp/resource",
+  "idl_tuples": [
+    "/home/tu/ros2_ws/build/demo_topic/rosidl_adapter/demo_topic:msg/Num.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/lyrical/lib/rosidl_typesupport_cpp/rosidl_typesupport_cpp",
+    "/opt/ros/lyrical/lib/python3.14/site-packages/rosidl_typesupport_cpp/__init__.py",
+    "/opt/ros/lyrical/share/rosidl_typesupport_cpp/resource/action__type_support.cpp.em",
+    "/opt/ros/lyrical/share/rosidl_typesupport_cpp/resource/idl__type_support.cpp.em",
+    "/opt/ros/lyrical/share/rosidl_typesupport_cpp/resource/msg__type_support.cpp.em",
+    "/opt/ros/lyrical/share/rosidl_typesupport_cpp/resource/srv__type_support.cpp.em",
+    "/home/tu/ros2_ws/build/demo_topic/rosidl_adapter/demo_topic/msg/Num.idl"
+  ]
+}

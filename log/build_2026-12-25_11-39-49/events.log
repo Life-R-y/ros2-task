@@ -1,0 +1,315 @@
+[0.000000] (-) TimerEvent: {}
+[0.000422] (demo_topic) JobQueued: {'identifier': 'demo_topic', 'dependencies': OrderedDict()}
+[0.000832] (demo_topic) JobStarted: {'identifier': 'demo_topic'}
+[0.007631] (demo_topic) JobProgress: {'identifier': 'demo_topic', 'progress': 'cmake'}
+[0.008120] (demo_topic) Command: {'cmd': ['/usr/bin/cmake', '/home/tu/ros2_ws/src/demo_topic', '-DCMAKE_INSTALL_PREFIX=/home/tu/ros2_ws/install/demo_topic'], 'cwd': '/home/tu/ros2_ws/build/demo_topic', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tu', 'FONTCONFIG_PATH': '/etc/fonts', 'GIO_MODULE_DIR': '/home/tu/snap/code/common/.cache/gio-modules', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/snap/code/273/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'GTK_EXE_PREFIX_VSCODE_SNAP_ORIG': '', 'GDK_BACKEND_VSCODE_SNAP_ORIG': '', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/tu', 'CHROME_DESKTOP': 'code_code.desktop', 'CONDA_SHLVL': '0', 'LOCPATH_VSCODE_SNAP_ORIG': '', 'OLDPWD': '/home/tu/ros2_ws', 'TERM_PROGRAM_VERSION': '1.143.1', 'DESKTOP_SESSION': 'ubuntu', 'GTK_PATH': '/snap/code/273/usr/lib/x86_64-linux-gnu/gtk-3.0', 'IM_CONFIG_ENTRY': 'profile', 'GTK_IM_MODULE_FILE': '/home/tu/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_MAIN': '/snap/code/273/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/snap/code/273/usr/share/code/code', 'MANAGERPID': '5234', 'SYSTEMD_EXEC_PID': '5806', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '89113', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/tu/ros2_ws/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'tu', 'MANAGERPIDFDID': '8341', 'JOURNAL_STREAM': '10:39170', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'tu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/lyrical/bin:/home/tu/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/tu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/snap/code/273/usr/share/code/bin/copilot-shim', 'GTK_EXE_PREFIX': '/snap/code/273/usr', 'INVOCATION_ID': '2324fa27248a409887ed7864be7ed1d0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LOCPATH': '/snap/code/273/usr/lib/locale', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIO_MODULE_DIR_VSCODE_SNAP_ORIG': '', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.J9QL03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-652f1a1a52.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/tu/snap/code/273/.local/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'CONDA_PYTHON_EXE': '/home/tu/anaconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GTK_PATH_VSCODE_SNAP_ORIG': '', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG': '', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tu/ros2_ws/build/demo_topic', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': '62789752082b3bcd7556e5140c04f240', 'CONDA_EXE': '/home/tu/anaconda3/bin/conda', 'XDG_DATA_DIRS': '/home/tu/snap/code/273/.local/share:/home/tu/snap/code/273:/snap/code/273/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[0.022262] (demo_topic) StdoutLine: {'line': b'-- Found ament_cmake: 2.8.10 (/opt/ros/lyrical/share/ament_cmake/cmake)\n'}
+[0.088249] (demo_topic) StdoutLine: {'line': b'-- Found rclcpp: 32.0.7 (/opt/ros/lyrical/share/rclcpp/cmake)\n'}
+[0.098850] (demo_topic) StdoutLine: {'line': b'-- Found rosidl_generator_c: 5.2.3 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)\n'}
+[0.100014] (-) TimerEvent: {}
+[0.101266] (demo_topic) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 5.2.3 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)\n'}
+[0.106099] (demo_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.111217] (demo_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.143501] (demo_topic) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.10.3 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)\n'}
+[0.144283] (demo_topic) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 9.4.12 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.160552] (demo_topic) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.199439] (demo_topic) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.8.1 (/opt/ros/lyrical/share/rosidl_default_generators/cmake)\n'}
+[0.200071] (-) TimerEvent: {}
+[0.203218] (demo_topic) StdoutLine: {'line': b'-- Found rosidl_adapter: 5.2.3 (/opt/ros/lyrical/share/rosidl_adapter/cmake)\n'}
+[0.300239] (-) TimerEvent: {}
+[0.400526] (-) TimerEvent: {}
+[0.469143] (demo_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.500648] (-) TimerEvent: {}
+[0.506980] (demo_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600743] (-) TimerEvent: {}
+[0.701885] (-) TimerEvent: {}
+[0.748619] (demo_topic) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter Development NumPy Development.Module Development.Embed\n'}
+[0.767636] (demo_topic) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter\n'}
+[0.797659] (demo_topic) StdoutLine: {'line': b'-- Configuring done (0.8s)\n'}
+[0.801999] (-) TimerEvent: {}
+[0.831848] (demo_topic) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.851080] (demo_topic) StdoutLine: {'line': b'-- Build files have been written to: /home/tu/ros2_ws/build/demo_topic\n'}
+[0.855527] (demo_topic) CommandEnded: {'returncode': 0}
+[0.856468] (demo_topic) JobProgress: {'identifier': 'demo_topic', 'progress': 'build'}
+[0.856500] (demo_topic) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tu/ros2_ws/build/demo_topic', '--', '-j24', '-l24'], 'cwd': '/home/tu/ros2_ws/build/demo_topic', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tu', 'FONTCONFIG_PATH': '/etc/fonts', 'GIO_MODULE_DIR': '/home/tu/snap/code/common/.cache/gio-modules', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/snap/code/273/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'GTK_EXE_PREFIX_VSCODE_SNAP_ORIG': '', 'GDK_BACKEND_VSCODE_SNAP_ORIG': '', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/tu', 'CHROME_DESKTOP': 'code_code.desktop', 'CONDA_SHLVL': '0', 'LOCPATH_VSCODE_SNAP_ORIG': '', 'OLDPWD': '/home/tu/ros2_ws', 'TERM_PROGRAM_VERSION': '1.143.1', 'DESKTOP_SESSION': 'ubuntu', 'GTK_PATH': '/snap/code/273/usr/lib/x86_64-linux-gnu/gtk-3.0', 'IM_CONFIG_ENTRY': 'profile', 'GTK_IM_MODULE_FILE': '/home/tu/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_MAIN': '/snap/code/273/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/snap/code/273/usr/share/code/code', 'MANAGERPID': '5234', 'SYSTEMD_EXEC_PID': '5806', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '89113', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/tu/ros2_ws/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'tu', 'MANAGERPIDFDID': '8341', 'JOURNAL_STREAM': '10:39170', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'tu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/lyrical/bin:/home/tu/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/tu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/snap/code/273/usr/share/code/bin/copilot-shim', 'GTK_EXE_PREFIX': '/snap/code/273/usr', 'INVOCATION_ID': '2324fa27248a409887ed7864be7ed1d0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LOCPATH': '/snap/code/273/usr/lib/locale', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIO_MODULE_DIR_VSCODE_SNAP_ORIG': '', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.J9QL03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-652f1a1a52.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/tu/snap/code/273/.local/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'CONDA_PYTHON_EXE': '/home/tu/anaconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GTK_PATH_VSCODE_SNAP_ORIG': '', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG': '', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tu/ros2_ws/build/demo_topic', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': '62789752082b3bcd7556e5140c04f240', 'CONDA_EXE': '/home/tu/anaconda3/bin/conda', 'XDG_DATA_DIRS': '/home/tu/snap/code/273/.local/share:/home/tu/snap/code/273:/snap/code/273/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[0.896315] (demo_topic) StdoutLine: {'line': b'[  2%] \x1b[1m\x1b[34mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[0.896515] (demo_topic) StdoutLine: {'line': b'[  5%] \x1b[1m\x1b[34mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[0.902081] (-) TimerEvent: {}
+[1.002306] (-) TimerEvent: {}
+[1.005795] (demo_topic) StdoutLine: {'line': b'[  5%] Built target demo_topic__rosidl_generator_type_description\n'}
+[1.015065] (demo_topic) StdoutLine: {'line': b'[  7%] \x1b[1m\x1b[34mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.023667] (demo_topic) StdoutLine: {'line': b'[ 10%] \x1b[1m\x1b[34mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.027132] (demo_topic) StdoutLine: {'line': b'[ 10%] Built target demo_topic__rs\n'}
+[1.102498] (-) TimerEvent: {}
+[1.174619] (demo_topic) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/demo_topic__rosidl_generator_c.dir/rosidl_generator_c/demo_topic/msg/detail/num__description.c.o\x1b[0m\n'}
+[1.174871] (demo_topic) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/demo_topic__rosidl_generator_c.dir/rosidl_generator_c/demo_topic/msg/detail/num__functions.c.o\x1b[0m\n'}
+[1.174968] (demo_topic) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/demo_topic__rosidl_generator_c.dir/rosidl_generator_c/demo_topic/msg/detail/num__type_support.c.o\x1b[0m\n'}
+[1.182739] (demo_topic) StdoutLine: {'line': b'[ 17%] Built target demo_topic__cpp\n'}
+[1.202631] (-) TimerEvent: {}
+[1.211459] (demo_topic) StdoutLine: {'line': b'[ 20%] \x1b[1m\x1b[32mLinking C shared library libdemo_topic__rosidl_generator_c.so\x1b[0m\n'}
+[1.241591] (demo_topic) StdoutLine: {'line': b'[ 20%] Built target demo_topic__rosidl_generator_c\n'}
+[1.248802] (demo_topic) StdoutLine: {'line': b'[ 23%] \x1b[1m\x1b[34mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.250371] (demo_topic) StdoutLine: {'line': b'[ 30%] \x1b[1m\x1b[34mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.250568] (demo_topic) StdoutLine: {'line': b'[ 30%] \x1b[1m\x1b[34mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[1.250657] (demo_topic) StdoutLine: {'line': b'[ 30%] \x1b[1m\x1b[34mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.250732] (demo_topic) StdoutLine: {'line': b'[ 33%] \x1b[1m\x1b[34mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[1.302823] (-) TimerEvent: {}
+[1.382735] (demo_topic) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/demo_topic/msg/num__type_support.cpp.o\x1b[0m\n'}
+[1.388638] (demo_topic) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_c.dir/rosidl_typesupport_c/demo_topic/msg/num__type_support.cpp.o\x1b[0m\n'}
+[1.399573] (demo_topic) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/demo_topic/msg/detail/num__type_support.cpp.o\x1b[0m\n'}
+[1.402992] (-) TimerEvent: {}
+[1.412556] (demo_topic) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/demo_topic/msg/detail/num__type_support_c.cpp.o\x1b[0m\n'}
+[1.439240] (demo_topic) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object CMakeFiles/demo_topic__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/demo_topic/msg/detail/num__type_support.c.o\x1b[0m\n'}
+[1.447876] (demo_topic) StdoutLine: {'line': b'[ 48%] \x1b[1m\x1b[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_c.so\x1b[0m\n'}
+[1.469161] (demo_topic) StdoutLine: {'line': b'[ 51%] \x1b[1m\x1b[32mLinking C shared library libdemo_topic__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[1.475828] (demo_topic) StdoutLine: {'line': b'[ 51%] Built target demo_topic__rosidl_typesupport_c\n'}
+[1.491312] (demo_topic) StdoutLine: {'line': b'[ 51%] Built target demo_topic__rosidl_typesupport_introspection_c\n'}
+[1.503082] (-) TimerEvent: {}
+[1.603336] (-) TimerEvent: {}
+[1.691145] (demo_topic) StdoutLine: {'line': b'[ 53%] \x1b[1m\x1b[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[1.692852] (demo_topic) StdoutLine: {'line': b'[ 56%] \x1b[1m\x1b[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[1.703478] (-) TimerEvent: {}
+[1.724483] (demo_topic) StdoutLine: {'line': b'[ 56%] Built target demo_topic__rosidl_typesupport_cpp\n'}
+[1.724682] (demo_topic) StdoutLine: {'line': b'[ 56%] Built target demo_topic__rosidl_typesupport_introspection_cpp\n'}
+[1.741408] (demo_topic) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/publisher_node.dir/src/publisher.cpp.o\x1b[0m\n'}
+[1.742651] (demo_topic) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/subscriber_node.dir/src/subscriber.cpp.o\x1b[0m\n'}
+[1.803608] (-) TimerEvent: {}
+[1.806522] (demo_topic) StdoutLine: {'line': b'[ 64%] \x1b[1m\x1b[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[1.850739] (demo_topic) StdoutLine: {'line': b'[ 64%] Built target demo_topic__rosidl_typesupport_fastrtps_c\n'}
+[1.860140] (demo_topic) StdoutLine: {'line': b'[ 66%] \x1b[1m\x1b[34mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.903727] (-) TimerEvent: {}
+[2.004000] (-) TimerEvent: {}
+[2.015070] (demo_topic) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/demo_topic__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/demo_topic/msg/detail/dds_fastrtps/num__type_support.cpp.o\x1b[0m\n'}
+[2.104207] (-) TimerEvent: {}
+[2.204587] (-) TimerEvent: {}
+[2.304987] (-) TimerEvent: {}
+[2.363395] (demo_topic) StdoutLine: {'line': b'[ 71%] \x1b[1m\x1b[32mLinking CXX shared library libdemo_topic__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[2.405083] (-) TimerEvent: {}
+[2.413253] (demo_topic) StdoutLine: {'line': b'[ 71%] Built target demo_topic__rosidl_typesupport_fastrtps_cpp\n'}
+[2.431170] (demo_topic) StdoutLine: {'line': b'[ 71%] Built target demo_topic\n'}
+[2.446995] (demo_topic) StdoutLine: {'line': b'[ 74%] \x1b[1m\x1b[34mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[2.505256] (-) TimerEvent: {}
+[2.605527] (-) TimerEvent: {}
+[2.646679] (demo_topic) StdoutLine: {'line': b'[ 74%] Built target demo_topic__py\n'}
+[2.664484] (demo_topic) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding C object CMakeFiles/demo_topic__rosidl_generator_py.dir/rosidl_generator_py/demo_topic/msg/_num_s.c.o\x1b[0m\n'}
+[2.672176] (demo_topic) StdoutLine: {'line': b'[ 76%] Built target ament_cmake_python_sync_demo_topic\n'}
+[2.705700] (-) TimerEvent: {}
+[2.786764] (demo_topic) StdoutLine: {'line': b'[ 79%] \x1b[1m\x1b[32mLinking C shared library libdemo_topic__rosidl_generator_py.so\x1b[0m\n'}
+[2.805857] (-) TimerEvent: {}
+[2.806145] (demo_topic) StdoutLine: {'line': b'running egg_info\n'}
+[2.814823] (demo_topic) StdoutLine: {'line': b'creating demo_topic.egg-info\n'}
+[2.815111] (demo_topic) StdoutLine: {'line': b'writing demo_topic.egg-info/PKG-INFO\n'}
+[2.815291] (demo_topic) StdoutLine: {'line': b'writing dependency_links to demo_topic.egg-info/dependency_links.txt\n'}
+[2.815509] (demo_topic) StdoutLine: {'line': b'writing top-level names to demo_topic.egg-info/top_level.txt\n'}
+[2.815623] (demo_topic) StdoutLine: {'line': b"writing manifest file 'demo_topic.egg-info/SOURCES.txt'\n"}
+[2.826601] (demo_topic) StdoutLine: {'line': b'[ 79%] Built target demo_topic__rosidl_generator_py\n'}
+[2.841638] (demo_topic) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/demo_topic_s__rosidl_typesupport_c.dir/rosidl_generator_py/demo_topic/_demo_topic_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[2.841874] (demo_topic) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/demo_topic_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/demo_topic/_demo_topic_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[2.843806] (demo_topic) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/demo_topic_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/demo_topic/_demo_topic_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[2.844594] (demo_topic) StdoutLine: {'line': b"reading manifest file 'demo_topic.egg-info/SOURCES.txt'\n"}
+[2.845252] (demo_topic) StdoutLine: {'line': b"writing manifest file 'demo_topic.egg-info/SOURCES.txt'\n"}
+[2.876257] (demo_topic) StdoutLine: {'line': b'[ 87%] Built target ament_cmake_python_build_demo_topic_egg\n'}
+[2.905291] (demo_topic) StdoutLine: {'line': b'[ 89%] \x1b[1m\x1b[32mLinking C shared module rosidl_generator_py/demo_topic/demo_topic_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.905999] (-) TimerEvent: {}
+[2.910348] (demo_topic) StdoutLine: {'line': b'[ 92%] \x1b[1m\x1b[32mLinking C shared module rosidl_generator_py/demo_topic/demo_topic_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.910586] (demo_topic) StdoutLine: {'line': b'[ 94%] \x1b[1m\x1b[32mLinking C shared module rosidl_generator_py/demo_topic/demo_topic_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[2.930288] (demo_topic) StdoutLine: {'line': b'[ 94%] Built target demo_topic_s__rosidl_typesupport_introspection_c\n'}
+[2.938120] (demo_topic) StdoutLine: {'line': b'[ 94%] Built target demo_topic_s__rosidl_typesupport_fastrtps_c\n'}
+[2.938266] (demo_topic) StdoutLine: {'line': b'[ 94%] Built target demo_topic_s__rosidl_typesupport_c\n'}
+[3.006095] (-) TimerEvent: {}
+[3.106368] (-) TimerEvent: {}
+[3.206687] (-) TimerEvent: {}
+[3.306993] (-) TimerEvent: {}
+[3.407317] (-) TimerEvent: {}
+[3.507614] (-) TimerEvent: {}
+[3.607951] (-) TimerEvent: {}
+[3.708261] (-) TimerEvent: {}
+[3.808569] (-) TimerEvent: {}
+[3.908909] (-) TimerEvent: {}
+[4.009212] (-) TimerEvent: {}
+[4.109557] (-) TimerEvent: {}
+[4.209882] (-) TimerEvent: {}
+[4.310130] (-) TimerEvent: {}
+[4.410384] (-) TimerEvent: {}
+[4.510686] (-) TimerEvent: {}
+[4.610992] (-) TimerEvent: {}
+[4.711208] (-) TimerEvent: {}
+[4.811505] (-) TimerEvent: {}
+[4.911818] (-) TimerEvent: {}
+[5.003021] (demo_topic) StdoutLine: {'line': b'[ 97%] \x1b[1m\x1b[32mLinking CXX executable publisher_node\x1b[0m\n'}
+[5.011996] (-) TimerEvent: {}
+[5.112212] (-) TimerEvent: {}
+[5.138687] (demo_topic) StdoutLine: {'line': b'[ 97%] Built target publisher_node\n'}
+[5.212333] (-) TimerEvent: {}
+[5.312652] (-) TimerEvent: {}
+[5.412944] (-) TimerEvent: {}
+[5.513261] (-) TimerEvent: {}
+[5.613571] (-) TimerEvent: {}
+[5.713865] (-) TimerEvent: {}
+[5.814077] (-) TimerEvent: {}
+[5.914368] (-) TimerEvent: {}
+[6.014654] (-) TimerEvent: {}
+[6.114951] (-) TimerEvent: {}
+[6.215235] (-) TimerEvent: {}
+[6.315558] (-) TimerEvent: {}
+[6.415872] (-) TimerEvent: {}
+[6.516111] (-) TimerEvent: {}
+[6.521566] (demo_topic) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking CXX executable subscriber_node\x1b[0m\n'}
+[6.616221] (-) TimerEvent: {}
+[6.669953] (demo_topic) StdoutLine: {'line': b'[100%] Built target subscriber_node\n'}
+[6.679369] (demo_topic) CommandEnded: {'returncode': 0}
+[6.680412] (demo_topic) JobProgress: {'identifier': 'demo_topic', 'progress': 'install'}
+[6.689266] (demo_topic) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tu/ros2_ws/build/demo_topic'], 'cwd': '/home/tu/ros2_ws/build/demo_topic', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tu', 'FONTCONFIG_PATH': '/etc/fonts', 'GIO_MODULE_DIR': '/home/tu/snap/code/common/.cache/gio-modules', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/snap/code/273/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'GTK_EXE_PREFIX_VSCODE_SNAP_ORIG': '', 'GDK_BACKEND_VSCODE_SNAP_ORIG': '', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/tu', 'CHROME_DESKTOP': 'code_code.desktop', 'CONDA_SHLVL': '0', 'LOCPATH_VSCODE_SNAP_ORIG': '', 'OLDPWD': '/home/tu/ros2_ws', 'TERM_PROGRAM_VERSION': '1.143.1', 'DESKTOP_SESSION': 'ubuntu', 'GTK_PATH': '/snap/code/273/usr/lib/x86_64-linux-gnu/gtk-3.0', 'IM_CONFIG_ENTRY': 'profile', 'GTK_IM_MODULE_FILE': '/home/tu/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_MAIN': '/snap/code/273/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/snap/code/273/usr/share/code/code', 'MANAGERPID': '5234', 'SYSTEMD_EXEC_PID': '5806', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '89113', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/tu/ros2_ws/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'tu', 'MANAGERPIDFDID': '8341', 'JOURNAL_STREAM': '10:39170', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'tu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/lyrical/bin:/home/tu/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/tu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/snap/code/273/usr/share/code/bin/copilot-shim', 'GTK_EXE_PREFIX': '/snap/code/273/usr', 'INVOCATION_ID': '2324fa27248a409887ed7864be7ed1d0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LOCPATH': '/snap/code/273/usr/lib/locale', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIO_MODULE_DIR_VSCODE_SNAP_ORIG': '', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.J9QL03', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-652f1a1a52.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/tu/snap/code/273/.local/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'CONDA_PYTHON_EXE': '/home/tu/anaconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GTK_PATH_VSCODE_SNAP_ORIG': '', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG': '', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tu/ros2_ws/build/demo_topic', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': '62789752082b3bcd7556e5140c04f240', 'CONDA_EXE': '/home/tu/anaconda3/bin/conda', 'XDG_DATA_DIRS': '/home/tu/snap/code/273/.local/share:/home/tu/snap/code/273:/snap/code/273/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[6.696100] (demo_topic) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.696289] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/ament_index/resource_index/rosidl_interfaces/demo_topic\n'}
+[6.696365] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/msg/Num.json\n'}
+[6.696405] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic\n'}
+[6.696433] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg\n'}
+[6.696459] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/num.h\n'}
+[6.696490] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_generator_c__visibility_control.h\n'}
+[6.696553] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail\n'}
+[6.696605] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__description.c\n'}
+[6.696689] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__struct.h\n'}
+[6.696768] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__functions.c\n'}
+[6.696861] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__functions.h\n'}
+[6.696948] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.h\n'}
+[6.697025] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.c\n'}
+[6.697149] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/library_path.sh\n'}
+[6.697242] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/library_path.dsv\n'}
+[6.697386] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_generator_c.so\n'}
+[6.697624] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_generator_c.so" to ""\n'}
+[6.697654] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic\n'}
+[6.697685] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg\n'}
+[6.697717] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[6.697803] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail\n'}
+[6.697840] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__rosidl_typesupport_fastrtps_c.h\n'}
+[6.697954] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_fastrtps_c.so\n'}
+[6.698204] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[6.698237] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic\n'}
+[6.698267] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg\n'}
+[6.698299] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/num.hpp\n'}
+[6.698391] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[6.698471] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail\n'}
+[6.698507] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__builder.hpp\n'}
+[6.698593] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__traits.hpp\n'}
+[6.698674] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.hpp\n'}
+[6.698755] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__struct.hpp\n'}
+[6.698858] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic\n'}
+[6.698889] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg\n'}
+[6.698923] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[6.699012] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail\n'}
+[6.699048] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.699129] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/dds_fastrtps\n'}
+[6.699207] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_fastrtps_cpp.so\n'}
+[6.699484] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[6.699534] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic\n'}
+[6.699569] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg\n'}
+[6.699600] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[6.699666] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail\n'}
+[6.699700] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__rosidl_typesupport_introspection_c.h\n'}
+[6.699785] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.c\n'}
+[6.699825] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_introspection_c.so\n'}
+[6.700062] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_introspection_c.so" to ""\n'}
+[6.700100] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_c.so\n'}
+[6.700312] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_c.so" to ""\n'}
+[6.700344] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic\n'}
+[6.700377] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg\n'}
+[6.700409] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail\n'}
+[6.700440] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__type_support.cpp\n'}
+[6.700538] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/include/demo_topic/demo_topic/msg/detail/num__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.700641] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_introspection_cpp.so\n'}
+[6.700895] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[6.700927] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_cpp.so\n'}
+[6.701148] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_typesupport_cpp.so" to ""\n'}
+[6.701183] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/pythonpath.sh\n'}
+[6.701277] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/pythonpath.dsv\n'}
+[6.701553] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_fastrtps_c.so\n'}
+[6.701775] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[6.701825] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_introspection_c.so\n'}
+[6.702105] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[6.702143] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_c.so\n'}
+[6.702360] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_c.so" to ""\n'}
+[6.702406] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_generator_py.so\n'}
+[6.702641] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/libdemo_topic__rosidl_generator_py.so" to ""\n'}
+[6.702754] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust\n'}
+[6.702821] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/Cargo.toml\n'}
+[6.702920] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src\n'}
+[6.703120] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src/msg\n'}
+[6.703156] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src/msg/rmw.rs\n'}
+[6.703202] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src/msg.rs\n'}
+[6.703242] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/src/lib.rs\n'}
+[6.703282] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/rust/build.rs\n'}
+[6.703348] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/msg/Num.idl\n'}
+[6.703397] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/msg/Num.msg\n'}
+[6.703463] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/demo_topic/publisher_node\n'}
+[6.704078] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/demo_topic/publisher_node" to ""\n'}
+[6.704111] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/demo_topic/subscriber_node\n'}
+[6.706227] (demo_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tu/ros2_ws/install/demo_topic/lib/demo_topic/subscriber_node" to ""\n'}
+[6.706279] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/ament_index/resource_index/package_run_dependencies/demo_topic\n'}
+[6.706312] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/ament_index/resource_index/parent_prefix_path/demo_topic\n'}
+[6.706349] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/ament_prefix_path.sh\n'}
+[6.706397] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/ament_prefix_path.dsv\n'}
+[6.706442] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/path.sh\n'}
+[6.706486] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/environment/path.dsv\n'}
+[6.706530] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.bash\n'}
+[6.706581] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.fish\n'}
+[6.706630] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.sh\n'}
+[6.706697] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.zsh\n'}
+[6.706731] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/local_setup.dsv\n'}
+[6.706773] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/package.dsv\n'}
+[6.706839] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/ament_index/resource_index/packages/demo_topic\n'}
+[6.706905] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_cExport.cmake\n'}
+[6.706959] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_cExport-noconfig.cmake\n'}
+[6.707010] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[6.707061] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[6.707111] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_cppExport.cmake\n'}
+[6.707166] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[6.707224] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[6.707275] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_introspection_cExport.cmake\n'}
+[6.707325] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[6.707375] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_cExport.cmake\n'}
+[6.707424] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[6.707474] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[6.707525] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[6.707575] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_cppExport.cmake\n'}
+[6.707623] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topic__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[6.707673] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_pyExport.cmake\n'}
+[6.707723] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/export_demo_topic__rosidl_generator_pyExport-noconfig.cmake\n'}
+[6.707769] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info\n'}
+[6.707801] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info/dependency_links.txt\n'}
+[6.707852] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info/top_level.txt\n'}
+[6.707896] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info/SOURCES.txt\n'}
+[6.707941] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic-0.0.0-py3.14.egg-info/PKG-INFO\n'}
+[6.707995] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic\n'}
+[6.708026] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_c.so\n'}
+[6.708060] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/_demo_topic_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[6.708090] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/_demo_topic_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[6.708125] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg\n'}
+[6.708158] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/__init__.py\n'}
+[6.708197] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/_num_s.c\n'}
+[6.708243] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/_num.py\n'}
+[6.708287] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/__init__.py\n'}
+[6.708329] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_fastrtps_c.so\n'}
+[6.708360] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/py.typed\n'}
+[6.708390] (demo_topic) StdoutLine: {'line': b'-- Up-to-date: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/demo_topic_s__rosidl_typesupport_introspection_c.so\n'}
+[6.708420] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/_demo_topic_s.ep.rosidl_typesupport_c.c\n'}
+[6.716364] (-) TimerEvent: {}
+[6.741553] (demo_topic) StdoutLine: {'line': b"Listing '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic'...\n"}
+[6.741672] (demo_topic) StdoutLine: {'line': b"Compiling '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/__init__.py'...\n"}
+[6.741703] (demo_topic) StdoutLine: {'line': b"Listing '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg'...\n"}
+[6.741730] (demo_topic) StdoutLine: {'line': b"Compiling '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/__init__.py'...\n"}
+[6.741756] (demo_topic) StdoutLine: {'line': b"Compiling '/home/tu/ros2_ws/install/demo_topic/lib/python3.14/site-packages/demo_topic/msg/_num.py'...\n"}
+[6.746090] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/rosidl_cmake-extras.cmake\n'}
+[6.746234] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[6.746267] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[6.746293] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[6.746326] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[6.746353] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[6.746378] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[6.746429] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[6.746466] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topicConfig.cmake\n'}
+[6.746489] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/cmake/demo_topicConfig-version.cmake\n'}
+[6.746511] (demo_topic) StdoutLine: {'line': b'-- Installing: /home/tu/ros2_ws/install/demo_topic/share/demo_topic/package.xml\n'}
+[6.748102] (demo_topic) CommandEnded: {'returncode': 0}
+[6.765501] (demo_topic) JobEnded: {'identifier': 'demo_topic', 'rc': 0}
+[6.765735] (-) EventReactorShutdown: {}
